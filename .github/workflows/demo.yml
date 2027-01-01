@@ -10,9 +10,14 @@ on:
           - prod
           - dev
           - qa
+      deploy:
+        description: 'do you want to deploy'
+        required: true
+        type: boolean
+        
 jobs:
   test:
-    if : ${{ inputs.env == 'prod' }} 
+    if : ${{ inputs.env == 'prod' && inputs.deploy == true }} 
     runs-on: ubuntu-slim
     steps:
       - name: Display the selected env
