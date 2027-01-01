@@ -11,3 +11,5 @@ jobs:
     steps:
       - name: running
         run: echo "hello Devops"
+      - name: print welcome
+        run: echo "hello everyone ,welcome to the classs"
