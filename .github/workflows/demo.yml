@@ -1,15 +1,19 @@
 name: CI
 on: 
-  push:
-    branches:
-      - main
   workflow_dispatch: 
+    inputs:
+      env:
+        description: 'select the req env'
+        required: true
+        type: choice
+        options:
+          - prod
+          - dev
+          - qa
 jobs:
   test:
     runs-on: ubuntu-slim
     steps:
-      - name: checkout repository
-        uses: actions/checkout@v4
-      - name: list repo files
-        run: ls -lrt
+      - name: Display the selected env
+        run: echo "selected env is {{inputs.env}}"
      
