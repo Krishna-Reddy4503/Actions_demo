@@ -13,4 +13,4 @@ jobs:
       - name: list repo files
         run: ls -lrt
       - name: print the output the file
-        run: cat touch.txt
+        run: cat hello.txt
