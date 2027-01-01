@@ -3,7 +3,7 @@ on:
   push:
     branches:
       - main
-
+  workflow_dispatch: 
 jobs:
   test:
     runs-on: ubuntu-slim
@@ -12,5 +12,4 @@ jobs:
         uses: actions/checkout@v4
       - name: list repo files
         run: ls -lrt
-      - name: print the output the file
-        run: cat hello.txt
+     
