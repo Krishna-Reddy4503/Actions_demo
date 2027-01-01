@@ -13,3 +13,9 @@ jobs:
         run: echo "hello Devops"
       - name: print welcome
         run: echo "hello everyone ,welcome to the classs"
+      - name: printing multiple lines
+        run: |
+          for i in {1..5}
+               do
+                  echo "$i"
+                done
