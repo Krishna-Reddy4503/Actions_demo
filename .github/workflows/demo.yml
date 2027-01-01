@@ -12,8 +12,9 @@ on:
           - qa
 jobs:
   test:
+    if : ${{ inputs.env == 'prod' }} 
     runs-on: ubuntu-slim
     steps:
       - name: Display the selected env
-        run: echo "selected env is ${{inputs.env}} "
+        run: echo "deployinfg to prod"
      
