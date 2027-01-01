@@ -15,5 +15,5 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - name: Display the selected env
-        run: echo "selected env is {{inputs.env}}"
+        run: echo "selected env is ${{inputs.env}} "
      
