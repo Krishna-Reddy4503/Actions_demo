@@ -1,6 +1,5 @@
 name: CI
-
-on:
+on: 
   push:
     branches:
       - main
@@ -9,13 +8,9 @@ jobs:
   test:
     runs-on: ubuntu-slim
     steps:
-      - name: running
-        run: echo "hello Devops"
-      - name: print welcome
-        run: echo "hello everyone ,welcome to the classs"
-      - name: printing multiple lines
-        run: |
-          for i in {1..5}
-               do
-                  echo "$i"
-                done
+      - name: checkout repository
+        uses: actions/checkout@v4
+      - name: list repo files
+        run: ls -lrt
+      - name: print the output the file
+        run: cat touch.txt
