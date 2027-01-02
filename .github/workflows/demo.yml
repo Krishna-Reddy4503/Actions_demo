@@ -4,8 +4,9 @@ on:
     inputs:
       env:
         description: 'please select the env'
-        type: boolean
+        type: string
         required: true
+        
         
 
 jobs:
