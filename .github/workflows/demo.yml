@@ -5,12 +5,11 @@ on:
       env:
         description: 'please select the env'
         type: string
-        required: true
-        
-        
+        required: true        
 
 jobs:
   test:
+    if: ${{ inputs.env == 'prod' }}
     runs-on: ubuntu-slim
     steps:
       - name: printing the output
