@@ -4,12 +4,9 @@ on:
     inputs:
       env:
         description: 'please select the env'
-        type: choice
+        type: boolean
         required: true
-        options:
-          - prod
-          - qa
-          - hello
+        
 
 jobs:
   test:
