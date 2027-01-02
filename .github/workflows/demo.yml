@@ -1,25 +1,20 @@
 name: CI
-on: 
-  workflow_dispatch: 
+on:
+  workflow_dispatch:
     inputs:
       env:
-        description: 'select the req env'
-        required: true
+        description: 'please select the env'
         type: choice
+        required: true
         options:
           - prod
-          - dev
           - qa
-      deploy:
-        description: 'do you want to deploy'
-        required: true
-        type: boolean
-        
+          - hello
+
 jobs:
   test:
-    if : ${{ inputs.env == 'prod' && inputs.deploy == true }} 
     runs-on: ubuntu-slim
     steps:
-      - name: Display the selected env
-        run: echo "deployinfg to prod"
-     
+      - name: printing the output
+        run: echo "you are selected ${{ inputs.env }}
+  
