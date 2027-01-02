@@ -1,17 +1,14 @@
 name: CI
 on:
   workflow_dispatch:
-    inputs:
-      env:
-        description: 'please select the env'
-        type: string
-        required: true        
 
 jobs:
   test:
-    if: ${{ inputs.env == 'prod' }}
     runs-on: ubuntu-slim
     steps:
-      - name: printing the output
-        run: echo "you are selected ${{ inputs.env }}"
+      - name: checking out the code
+        uses: actions/checkout@v4
+      - name: run the code
+        run: node app.js
+
   
