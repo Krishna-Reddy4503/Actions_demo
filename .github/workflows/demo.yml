@@ -16,5 +16,5 @@ jobs:
     runs-on: ubuntu-slim
     steps:
       - name: printing the output
-        run: echo "you are selected ${{ inputs.env }}
+        run: echo "you are selected ${{ inputs.env }} "
   
